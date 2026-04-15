@@ -1,0 +1,13 @@
+[Bb]in/
+[Oo]bj/
+*.user
+*.userosscache
+*.sln.docuser.
+.vs/
+.vscode/
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+appsettings.Development.json
+.DS_Store

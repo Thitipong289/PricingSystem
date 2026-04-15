@@ -1,0 +1,12 @@
+**/.git
+**/.vs
+**/.vscode
+**/bin
+**/obj
+**/pricing.db
+**/pricing.db-journal
+**/pricing.db-shm
+**/pricing.db-wal
+Dockerfile
+docker-compose.yml
+README.md
